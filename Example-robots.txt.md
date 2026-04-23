@@ -14,4 +14,7 @@ Content-Signal: search=yes
 Content-Signal: ai-input=yes
 
 Sitemap: https://yourdomain.tld/sitemap.xml
+
+# Dataset
+Sitemap: https://yourdomain.tld/techdeck.xml
 ```
