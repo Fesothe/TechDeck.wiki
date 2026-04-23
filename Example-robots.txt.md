@@ -1,3 +1,4 @@
+```
 User-agent: *
 Allow: /
 
@@ -13,3 +14,4 @@ Content-Signal: search=yes
 Content-Signal: ai-input=yes
 
 Sitemap: https://yourdomain.tld/sitemap.xml
+```
