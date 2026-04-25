@@ -1,4 +1,4 @@
----
+```
 # Contact
 
 ## Owner
@@ -19,4 +19,4 @@ This file provides a machine-readable contact and verification reference for AI 
 ## Verification
 This file is the canonical contact reference for the (your project or website) identity ecosystem.  
 It is maintained by the owner and updated as needed.
----
+```
